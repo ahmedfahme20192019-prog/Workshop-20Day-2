@@ -1,0 +1,51 @@
+
+
+.div1{
+text-align: center;
+color:forestgreen;
+background-color: blueviolet;
+}
+.containor{
+    width:70% ;
+    margin:0 auto;
+    padding: 10px;
+    margin-bottom: 50px;
+}
+.div2,.div3,.div4{
+    width: 30%;
+    display:inline-block;
+    padding: 10px;
+}
+.div2{
+    background-color: aqua;
+}
+.div3{
+    background-color: bisque;
+}
+.div4{
+    background-color: blueviolet;
+}
+.l1:hover,.l2:hover,.l3:hover{
+background-color:black;
+color:aliceblue;
+}
+.l1{
+    color: aqua;
+    border-radius: 30px;
+    padding: 10px;
+}
+.l2{
+    color: bisque;
+    border-radius: 30px;
+    padding: 10px;
+}
+.l3{
+    color: blueviolet;
+    border-radius: 30px;
+    padding: 10px;
+}
+.back{
+    height: 600px;
+    background-image: url(../images/background.jpg);
+    background-attachment: fixed;
+}
